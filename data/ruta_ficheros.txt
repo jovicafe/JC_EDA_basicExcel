@@ -1,0 +1,4 @@
+https://www.kaggle.com/datasets/vjchoudhary7/hr-analytics-case-study?select=data_dictionary.xlsx
+
+HR Analytics Case Study
+Employee Attrition Analysis (Logistic Regression Model)
